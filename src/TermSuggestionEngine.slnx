@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/TermSuggestionEngine.Application.UnitTests/TermSuggestionEngine.Application.UnitTests.csproj" Id="0882ef24-15ed-4ec2-b621-cb614d301378" />
+    <Project Path="Tests/TermSuggestionEngine.Domain.Tests/TermSuggestionEngine.Domain.UnitTests.csproj" Id="4ba61a73-1407-4ebe-a1eb-137bf34101a3" />
+    <Project Path="Tests/TermSuggestionEngine.Infrastructure.UnitTests/TermSuggestionEngine.Infrastructure.UnitTests.csproj" Id="984cdd7b-faae-472e-905d-763fb706092e" />
+  </Folder>
+  <Project Path="TermSuggestionEngine.Application/TermSuggestionEngine.Application.csproj" Id="67037222-23e8-4cec-bb7f-5f7ff59f6bc4" />
+  <Project Path="TermSuggestionEngine.Api/TermSuggestionEngine.Api.csproj" Id="9a42c2a6-e141-4129-b66c-147b90998de0" />
+  <Project Path="TermSuggestionEngine.Domain/TermSuggestionEngine.Domain.csproj" Id="578583eb-ec80-4878-9dca-35eb31e132cf" />
+  <Project Path="TermSuggestionEngine.Infrastructure/TermSuggestionEngine.Infrastructure.csproj" Id="edc1d0cf-abdb-4da5-abf8-df7bb88e8c25" />
+  <Project Path="TermSuggestionEngine.Shared/TermSuggestionEngine.Shared.csproj" Id="d8423954-11af-49fc-8b57-04d872bc9807" />
+</Solution>

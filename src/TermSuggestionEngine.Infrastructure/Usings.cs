@@ -1,0 +1,11 @@
+﻿global using TechnicalTest.TermSuggestionEngine.Application;
+global using TechnicalTest.TermSuggestionEngine.Domain;
+global using TechnicalTest.TermSuggestionEngine.Domain.Interfaces;
+global using TechnicalTest.TermSuggestionEngine.Infrastructure.AppSettings;
+global using TechnicalTest.TermSuggestionEngine.Infrastructure.Calculators;
+global using TechnicalTest.TermSuggestionEngine.Infrastructure.Repositories;
+global using TechnicalTest.TermSuggestionEngine.Shared.Errors;
+global using TechnicalTest.TermSuggestionEngine.Shared.Exceptions;
+global using TechnicalTest.TermSuggestionEngine.Shared.Utilities;
+global using Microsoft.Extensions.DependencyInjection;
+global using Microsoft.Extensions.Configuration;

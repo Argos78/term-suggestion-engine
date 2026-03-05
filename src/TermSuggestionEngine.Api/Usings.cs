@@ -1,0 +1,10 @@
+﻿global using TechnicalTest.TermSuggestionEngine.Api.Middlewares;
+global using TechnicalTest.TermSuggestionEngine.Api.Setup;
+global using TechnicalTest.TermSuggestionEngine.Application.Contracts.Requests;
+global using TechnicalTest.TermSuggestionEngine.Application.Contracts.Responses;
+global using TechnicalTest.TermSuggestionEngine.Application.Services.Interfaces;
+global using TechnicalTest.TermSuggestionEngine.Infrastructure.Configuration;
+global using TechnicalTest.TermSuggestionEngine.Shared.Errors;
+global using TechnicalTest.TermSuggestionEngine.Shared.Exceptions;
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.OpenApi.Models;
